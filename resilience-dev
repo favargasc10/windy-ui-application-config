@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: resilience
+  config:
+    activate:
+      on-profile: resilience
+
+resilience:
+  circuitbreaker:
+    instances:
+      client:
+        registerHealthIndicator: true
+        slidingWindowSize: 10
+        failureRateThreshold: 50
+        waitDurationInOpenState: 5s
+  retry:
+    instances:
+      clientRetry:
+        maxAttempts: 3
+        waitDuration: 2s
+      stateClientRetry:
+        maxAttempts: 3
+        waitDuration: 2s
