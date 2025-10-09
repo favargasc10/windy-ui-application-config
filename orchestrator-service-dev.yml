@@ -4,7 +4,7 @@ spring:
 
   config:
     import: "optional:configserver:http://localhost:8888"
-    profile: default
+    profile: dev
     fail-fast: true
 
   cloud:
