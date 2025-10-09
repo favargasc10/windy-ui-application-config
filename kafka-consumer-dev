@@ -3,7 +3,7 @@ spring:
     name: kafka-consumer
   config:
     activate:
-      on-profile: kafka-consumer
+      on-profile: kafka-consumer-dev
 
   cloud:
     stream:
