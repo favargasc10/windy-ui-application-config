@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: kafka-processor
+  config:
+    activate:
+      on-profile: kafka-processor-dev
+
+  cloud:
+    stream:
+      function:
+        definition: "${stream.function:defaultConsumer}"
+      bindings:
+        defaultConsumer-out-0:
+          destination: "${kafka.output.topic:OUTPUT_TOPIC}"
+          content-type: text/plain
+      kafka:
+        binder:
+          brokers: "${kafka.brokers:localhost:9092}"
+          auto-create-topics: true
