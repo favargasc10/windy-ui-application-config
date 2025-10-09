@@ -2,6 +2,7 @@ spring:
   config:
     activate:
       on-profile: dev
+
   datasource:
     url: jdbc:postgresql://localhost:5432/weather
     username: fabian
