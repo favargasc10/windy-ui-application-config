@@ -1,4 +1,4 @@
 spring:
-  logging:
-    level:
-      root: DEBUG
+  config:
+    activate:
+      on-profile: dev
