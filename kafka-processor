@@ -1,7 +1,7 @@
 spring:
   config:
     activate:
-      on-profile: kafka-processor-dev
+      on-profile: kafka-processor
 
   cloud:
     stream:
