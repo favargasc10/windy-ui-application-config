@@ -1,12 +1,12 @@
+
 spring:
   application:
     name: orchestrator-service
-
+  profiles:
+    active: dev
   config:
     import: "optional:configserver:http://localhost:8888"
-    profile: dev
     fail-fast: true
-
   cloud:
     stream:
       bindings:
