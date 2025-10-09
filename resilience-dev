@@ -16,6 +16,3 @@ resilience:
       clientRetry:
         maxAttempts: 3
         waitDuration: 2s
-      stateClientRetry:
-        maxAttempts: 3
-        waitDuration: 2s
