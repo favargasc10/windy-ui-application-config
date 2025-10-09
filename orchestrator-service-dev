@@ -2,7 +2,7 @@ spring:
   application:
     name: orchestrator-service
   profiles:
-    active: dev,postgres-dev,kafka-processor-dev,kafka-consumer-dev,resilience-dev
+    active: dev,postgres-dev,kafka-processor-dev,resilience-dev
   config:
     import: "optional:configserver:http://localhost:8888"
     fail-fast: true
