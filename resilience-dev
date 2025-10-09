@@ -1,6 +1,4 @@
 spring:
-  application:
-    name: resilience
   config:
     activate:
       on-profile: resilience
