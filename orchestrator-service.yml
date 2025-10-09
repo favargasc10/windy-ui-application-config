@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: orchestrator-service
+
+  config:
+    import: "optional:configserver:http://localhost:8888"
+    profile: default
+    fail-fast: true
+
+  cloud:
+    stream:
+      bindings:
+        to-process-producer-out-0:
+          destination: TO_PROCESS
+      kafka:
+        binder:
+          brokers: localhost:9092
