@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: kafka-consumer
+  config:
+    activate:
+      on-profile: kafka-consumer
+
+  cloud:
+    stream:
+      bindings:
+        defaultConsumer-in-0:
+          destination: "${kafka.input.topic:INPUT_TOPIC}"
+          group: "${kafka.input.group:DEFAULT_GROUP}"
+          content-type: text/plain
+          consumer:
+            auto-offset-reset: earliest
+      kafka:
+        binder:
+          brokers: "${kafka.brokers:localhost:9092}"
+          auto-create-topics: true
